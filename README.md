@@ -13,3 +13,8 @@ Java 8 port of ISO-RELAX
 
 My personal [Coding Styleguide](https://github.com/phax/meta/blob/master/CodingStyleguide.md) |
 It is appreciated if you star the GitHub project if you like it.
+
+# News and noteworthy
+
+v1.2.0 - work in progress
+* Added the new class `CIsoRelaxVersion` in `ph-isorelax` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-isorelax-version.properties`
